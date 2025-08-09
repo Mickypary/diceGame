@@ -169,3 +169,83 @@ main {
 .hidden {
   display: none;
 }
+
+@media screen and (max-width: 1024px) {
+  main {
+    position: relative;
+    width: 100rem;
+    height: 114rem;
+    background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(200px);
+    filter: blur();
+    box-shadow: 0 3rem 5rem rgba(0, 0, 0, 0.25);
+    border-radius: 9px;
+    overflow: hidden;
+    flex-direction: column;
+  }
+
+  .btn {
+    position: absolute;
+    left: 80%;
+    transform: translateX(-50%);
+    color: #444;
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-weight: 400;
+    transition: all 0.2s;
+    background-color: white;
+    background-color: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 0.7rem 2.5rem;
+    border-radius: 50rem;
+    box-shadow: 0 1.75rem 3.5rem rgba(0, 0, 0, 0.1);
+  }
+
+  .btn--roll {
+    top: 43.3rem;
+    left: 10rem;
+  }
+
+  .btn--hold {
+    top: 56.1rem;
+  }
+
+  .current {
+    background-color: #c7365f;
+    opacity: 0.8;
+    border-radius: 9px;
+    color: #fff;
+    width: 41%;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.75s;
+  }
+
+  .player {
+    flex: 50%;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    transition: all 0.75s;
+    justify-content: start;
+  }
+
+  .dice {
+    top: 51.5rem;
+    left: 14rem;
+  }
+
+  .score {
+    font-size: 8rem;
+    font-weight: 300;
+    color: #c7365f;
+    margin-bottom: -29rem;
+    text-align: left;
+    order: 3;
+  }
+}
