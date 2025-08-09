@@ -214,6 +214,10 @@ main {
     top: 56.1rem;
   }
 
+  .btn--new {
+    top: 64rem;
+  }
+
   .current {
     background-color: #c7365f;
     opacity: 0.8;
